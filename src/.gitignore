@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+.vscode/
+results/
+logs/
+OUT_SUMMARY/
+OUT_TRADES_10/
+OUT_TRADES_15/
